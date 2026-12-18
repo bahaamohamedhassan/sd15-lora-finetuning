@@ -1,6 +1,6 @@
 # LoRA Fine-Tuning of Stable Diffusion 1.5 on a 6 GB Laptop GPU
 
-Bachelor thesis project (German University in Cairo, 2026): parameter-efficient fine-tuning of Stable Diffusion 1.5 with **LoRA**, trained end to end on a consumer **NVIDIA RTX 3060 Laptop GPU (6 GB VRAM)**, plus an app that stacks several adapters at inference time.
+Bachelor thesis project (German University in Cairo, 2026), **graded A+ (0.7, the highest grade on the German scale)**: parameter-efficient fine-tuning of Stable Diffusion 1.5 with **LoRA**, trained end to end on a consumer **NVIDIA RTX 3060 Laptop GPU (6 GB VRAM)**, plus an app that stacks several adapters at inference time.
 
 A rank-16 adapter trains **3,188,736 parameters**, about **0.37% of the 860M-parameter U-Net**. It is saved as a **6–13 MB** file, compared with ~1.7 GB for a full fine-tuned U-Net.
 
