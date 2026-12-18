@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+data/
+outputs/*/samples/
+outputs/anime_lora/
+*.ckpt
+.ipynb_checkpoints/

@@ -1,0 +1,12 @@
+torch
+torchvision
+diffusers
+transformers
+accelerate
+peft>=0.13.1
+safetensors
+datasets
+streamlit
+pillow
+numpy
+matplotlib
